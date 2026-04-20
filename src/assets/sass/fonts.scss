@@ -1,0 +1,9 @@
+$Orbitron:("Bold",700),("Medium",500)("Regular",600);
+
+@each $name,$weight in $Orbitron{
+    @font-face {
+        font-family:"Orbitron";
+        src: url(../fonts/Orbitron-#{$name}.ttf);
+        font-weight: $weight;
+    }
+}    
